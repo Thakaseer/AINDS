@@ -1,0 +1,9 @@
+@echo off
+cd /d "C:\Users\MA PRO\Desktop\AI"
+echo Installing dependencies...
+"C:\Users\MA PRO\Desktop\AI\venv310\Scripts\python.exe" -m pip install -r requirements.txt
+echo Verifying TensorFlow import...
+"C:\Users\MA PRO\Desktop\AI\venv310\Scripts\python.exe" -c "import tensorflow as tf; print(tf.__version__); import tensorflow.keras as keras; print('keras ok')"
+echo Running training script...
+"C:\Users\MA PRO\Desktop\AI\venv310\Scripts\python.exe" train.py --dataset data/KDDTest+.csv --output data/models
+pause
